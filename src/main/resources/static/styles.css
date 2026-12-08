@@ -1,0 +1,203 @@
+/* basic elements */
+
+body { 
+	padding: 0px;
+	color: #505050;
+	background-color: #f3cec8;
+}
+
+h1 {
+	color: #c8edf3;
+	text-align: center;
+	-webkit-text-stroke: 1px #505050; 
+
+}
+
+h2 {
+	color: #c8edf3;
+	text-align: center;
+	-webkit-text-stroke: 1px #505050; 
+
+}
+
+p {
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+/* fancy scroll videos */
+
+.scroll-container {
+	position: relative;
+	height: 400vh; 
+}
+
+.canvas-sticky {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.canvas-sticky canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* grinathy */
+
+.container {
+	position: fixed;
+	width: 100px;
+	height: 100px;
+	z-index: 6;
+}
+
+.pinned-top-left {
+	position: absolute;
+	top: 10;   
+	left: 10;
+	width: 50px;
+	height: auto;
+	z-index: 6;
+}
+
+/* sidenav */
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 7;
+  top: 0;
+  left: 0;
+  background-color: #c8edf3;
+  overflow-x: hidden;
+  padding-top: 50px;
+  transition: 0.15s;
+}
+
+.sidenav a {
+  padding: 7px 7px 7px 28px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #f3cec8;
+  display: block;
+  transition: 0.15s;
+  -webkit-text-stroke: .5px #505050; 
+}
+
+.sidenav a:hover {
+  color: #505050;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 13px;
+  font-size: 37px;
+  margin-left: 25px;
+}
+
+#main {
+  transition: margin-left .15s;
+  padding: 20px;
+}
+
+@media screen and (max-height: 500px) {
+  .sidenav {padding-top: 17px;}
+  .sidenav a {font-size: 17px;}
+}
+
+/* sign in / out strip */
+
+.authbar {
+  position: fixed;
+  top: 10px;
+  right: 14px;
+  z-index: 6;
+  font-size: 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: rgba(243, 206, 200, 1);
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.authbar a, .linkbtn {
+  color: #505050;
+}
+
+form.inline { display: inline; margin: 0; }
+
+.linkbtn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* likes */
+
+.like-row { text-align: center; margin-top: 12px; }
+
+.like-btn {
+  font-size: 18px;
+  padding: 6px 16px;
+  border: 2px solid #505050;
+  border-radius: 999px;
+  background: #c8edf3;
+  color: #505050;
+  cursor: pointer;
+}
+
+.like-btn.liked { background: #505050; color: #f3cec8; }
+.like-heart { margin-right: 8px; }
+
+/* login + admin pages */
+
+.panel {
+  max-width: 460px;
+  margin: 40px auto;
+  padding: 20px 24px;
+  background: #fff8f7;
+  border: 2px solid #c8edf3;
+  border-radius: 12px;
+}
+
+.panel.wide { max-width: 760px; }
+.panel p { margin: 8px 0; }
+.panel input[type=text], .panel input[type=email], .panel input[type=number], .panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  font: inherit;
+  border: 1px solid #505050;
+  border-radius: 6px;
+  background: #fff;
+}
+.panel button {
+  font: inherit;
+  padding: 8px 16px;
+  margin-top: 8px;
+  border: 2px solid #505050;
+  border-radius: 6px;
+  background: #c8edf3;
+  color: #505050;
+  cursor: pointer;
+}
+.panel button.danger { background: #f3a8a0; }
+.panel button.linkbtn { border: none; background: none; padding: 0; margin: 0; }
+.panel .field { margin-bottom: 14px; }
+.panel .field label { display: block; font-weight: bold; margin-bottom: 4px; }
+.panel .hint { font-size: 13px; margin: 4px 0 0; }
+.panel .error { color: #a02020; font-weight: bold; }
+.admin-table { width: 100%; border-collapse: collapse; }
+.admin-table th, .admin-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #c8edf3; }

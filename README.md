@@ -1,0 +1,49 @@
+# portfolio
+
+## to run locally:
+
+sudo docker compose up -d
+source .env && ./gradlew run
+
+then visit http://localhost:8080
+
+uses 
+kotlin,
+kotlin.x,
+ktor,
+postgres+jdbc in docker,
+jakarta mail api
+
+Tables are created automatically on startup from src/main/resources/db/schema.sql 
+
+the two original projects are copied into the database the first time it is empty.
+
+sign into the admin account (from .env) to get an admin page link.
+
+## environment variables - set in .env 
+
+| variable                         | default                                      | notes                                                                  |
+|----------------------------------|----------------------------------------------|------------------------------------------------------------------------|
+| `PORT`                           | `8080`                                       |                                                                        |
+| `BASE_URL`                       | `http://localhost:8080`                      | public url, used in emailed links. 									   |
+| `DATABASE_URL`                   | `jdbc:postgresql://localhost:5432/portfolio` |                                                                        |
+| `DB_USER` / `DB_PASSWORD`        | `postgres` / none                            |                                                                        |
+| `ADMIN_EMAILS`                   | none                                         | comma separated; these emails become admins when they sign in          |
+| `SMTP_HOST`                      | none                                         | unset = dev mode (links printed)                                       |
+| `SMTP_PORT`                      | `587`                                        |                                                                        |
+| `SMTP_USER` / `SMTP_PASSWORD`    | none                                         |  													   				   |
+| `MAIL_FROM`                      | `portfolio <no-reply@localhost>`             | 	                          						   	  		       |
+
+## layout
+
+- Application.kt - server, startup, /
+- Auth.kt - magic links, sessions, csrf, login routes
+- Likes.kt - POST /projects/{id}/like
+- Admin.kt - /admin routes
+- AdminPages.kt - /admin forms
+- Projects.kt - project model, validation, SQL
+- Pages.kt - public page + login pages
+- Database.kt - database methods
+- Config.kt - config settings, uses .env
+- Mailer.kt - email routes and methods
+- src/main/resources/static/ - styles.css, JS, images, etc.
