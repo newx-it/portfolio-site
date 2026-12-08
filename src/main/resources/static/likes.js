@@ -1,4 +1,4 @@
-// upgrades the like forms to fetch() so the page doesn't reload every single time (annoying)
+// upgrades the like forms so the page doesn't reload every single time (annoying)
 // without js the forms still work as normal posts.
 
 document.querySelectorAll(".like-form").forEach((form) => { // selects all "like-form"s
