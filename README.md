@@ -56,4 +56,4 @@ erd:
 
 endpoint chart:
 
-![endpoint chart]('endpoint-chart.jpg')
+![endpoint chart](endpoint-chart.jpg)
