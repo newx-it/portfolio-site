@@ -51,7 +51,9 @@ layout
 - src/main/resources/static/ - styles.css, JS, images, etc.
 
 erd:
+
 ![er diagram](db-erd.jpg)
 
 endpoint chart:
-![endpoint chart](endpoint chart.jpg)
+
+![endpoint chart]('endpoint-chart.jpg')
