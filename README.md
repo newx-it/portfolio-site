@@ -1,9 +1,10 @@
 # portfolio
 
-## to run locally:
+to run locally:
 
-sudo docker compose up -d
-source .env && ./gradlew run
+```sudo docker compose up -d
+
+source .env && ./gradlew run```
 
 then visit http://localhost:8080
 
@@ -34,7 +35,7 @@ sign into the admin account (from .env) to get an admin page link.
 | `SMTP_USER` / `SMTP_PASSWORD`    | none                                         |  													   				   |
 | `MAIL_FROM`                      | `portfolio <no-reply@localhost>`             | 	                          						   	  		       |
 
-## layout
+layout
 
 - Application.kt - server, startup, /
 - Auth.kt - magic links, sessions, csrf, login routes
@@ -47,3 +48,9 @@ sign into the admin account (from .env) to get an admin page link.
 - Config.kt - config settings, uses .env
 - Mailer.kt - email routes and methods
 - src/main/resources/static/ - styles.css, JS, images, etc.
+
+erd:
+![er diagram](db-erd.jpg)
+
+endpoint chart:
+![endpoint chart](endpoint chart.jpg)
