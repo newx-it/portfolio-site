@@ -4,7 +4,8 @@ to run locally:
 
 ```sudo docker compose up -d
 
-source .env && ./gradlew run```
+source .env && ./gradlew run
+```
 
 then visit http://localhost:8080
 
