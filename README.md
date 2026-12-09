@@ -23,11 +23,11 @@ jakarta mail api,
 fetch api.
 
 ## details
-tables are created automatically on startup from src/main/resources/db/schema.sql 
+tables are created automatically on startup from `src/main/resources/db/schema.sql`
 
 two default projects are copied into the database the first time it is empty.
 
-sign into the admin account (from .env) to get an admin page link.
+sign into the admin account (from `.env`) to get an admin page link.
 
 ## Possible future extensions 
 | feature 				 |
@@ -37,7 +37,7 @@ sign into the admin account (from .env) to get an admin page link.
 | in-page image uploads	 |
 
 
-## environment variables - set in .env 
+## environment variables
 
 | variable                         | default                                      | notes                                                                  |
 |----------------------------------|----------------------------------------------|------------------------------------------------------------------------|
@@ -53,17 +53,17 @@ sign into the admin account (from .env) to get an admin page link.
 
 ## layout:
 
-- Application.kt - server, startup, /
-- Auth.kt - magic links, sessions, csrf, login routes
-- Likes.kt - POST /projects/{id}/like
-- Admin.kt - /admin routes
-- AdminPages.kt - /admin forms
-- Projects.kt - project model, validation, SQL
-- Pages.kt - public page + login pages
-- Database.kt - database methods
-- Config.kt - config settings, uses .env
-- Mailer.kt - email routes and methods
-- src/main/resources/static/ - styles.css, JS, images, etc.
+- `Application.kt` - server, startup, `/`
+- `Auth.kt` - magic links, sessions, csrf, login routes
+- `Likes.kt` - POST /projects/{id}/like
+- `Admin.kt` - /admin routes
+- `AdminPages.kt` - /admin forms
+- `Projects.kt` - project model, validation, SQL
+- `Pages.kt` - public page + login pages
+- `Database.kt` - database methods
+- `Config.kt` - config settings, uses `.env`
+- `Mailer.kt` - email routes and methods
+- `src/main/resources/static/` - `styles.css`, JS, images, etc.
 
 ## erd:
 
