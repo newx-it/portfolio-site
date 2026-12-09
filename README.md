@@ -18,7 +18,9 @@ ktor server framework,
 
 postgres+jdbc database in docker,
 
-jakarta mail api.
+jakarta mail api,
+
+fetch api.
 
 ## details
 tables are created automatically on startup from src/main/resources/db/schema.sql 
