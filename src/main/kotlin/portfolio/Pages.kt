@@ -86,10 +86,9 @@ fun HTML.portfolioPage(projects: List<ProjectView>, user: CurrentUser?) {
         authBar(user)
 
         // site header
-        div(classes = "panel") {
+        div {
             id = "header"
-            h1 { +"isaac \"newx\" turner" }
-            h2 { +"portfolio Site" }
+            h2 { +"newx - portfolio site" }
             p {}
         }
 
@@ -98,9 +97,11 @@ fun HTML.portfolioPage(projects: List<ProjectView>, user: CurrentUser?) {
             id = "content"
 
             projects.forEach { project ->
-                h2 {
-                    id = project.anchor
-                    +project.title
+				div(classes = "panel") {
+	                h1 {
+	                    id = project.anchor
+	                    +project.title
+	                }
                 }
 
                 div(classes = "scroll-container") {
