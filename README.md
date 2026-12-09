@@ -22,6 +22,13 @@ the two original projects are copied into the database the first time it is empt
 
 sign into the admin account (from .env) to get an admin page link.
 
+| Possible future extensions |
+|----------------------------|
+| posts from other users	 |
+| separate blog page 		 |
+| in-page image uploads	 	 |
+
+
 ## environment variables - set in .env 
 
 | variable                         | default                                      | notes                                                                  |
