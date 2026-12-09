@@ -23,7 +23,7 @@ jakarta mail api.
 ## details
 tables are created automatically on startup from src/main/resources/db/schema.sql 
 
-the two original projects are copied into the database the first time it is empty.
+two default projects are copied into the database the first time it is empty.
 
 sign into the admin account (from .env) to get an admin page link.
 
