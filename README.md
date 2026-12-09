@@ -1,4 +1,4 @@
-# portfolio
+# newx portfolio site
 
 to run locally:
 
@@ -9,24 +9,30 @@ source .env && ./gradlew run
 
 then visit http://localhost:8080
 
-uses 
+## tech stack
 kotlin,
-kotlin.x,
-ktor,
-postgres+jdbc in docker,
-jakarta mail api
 
+kotlin.x HTML DSL,
+
+ktor server framework,
+
+postgres+jdbc database in docker,
+
+jakarta mail api.
+
+## details
 tables are created automatically on startup from src/main/resources/db/schema.sql 
 
 the two original projects are copied into the database the first time it is empty.
 
 sign into the admin account (from .env) to get an admin page link.
 
-| Possible future extensions |
-|----------------------------|
-| posts from other users	 |
-| separate blog page 		 |
-| in-page image uploads	 	 |
+## Possible future extensions 
+| feature 				 |
+|------------------------|
+| posts from other users |
+| separate blog page 	 |
+| in-page image uploads	 |
 
 
 ## environment variables - set in .env 
@@ -43,7 +49,7 @@ sign into the admin account (from .env) to get an admin page link.
 | `SMTP_USER` / `SMTP_PASSWORD`    | none                                         |  													   				   |
 | `MAIL_FROM`                      | `portfolio <no-reply@localhost>`             | 	                          						   	  		       |
 
-layout:
+## layout:
 
 - Application.kt - server, startup, /
 - Auth.kt - magic links, sessions, csrf, login routes
@@ -57,10 +63,10 @@ layout:
 - Mailer.kt - email routes and methods
 - src/main/resources/static/ - styles.css, JS, images, etc.
 
-erd:
+## erd:
 
 ![er diagram](db-erd.jpg)
 
-endpoint chart:
+## endpoint chart:
 
 ![endpoint chart](endpoint-chart.jpg)
