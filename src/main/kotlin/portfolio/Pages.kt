@@ -86,7 +86,7 @@ fun HTML.portfolioPage(projects: List<ProjectView>, user: CurrentUser?) {
         authBar(user)
 
         // site header
-        div {
+        div(classes = "panel") {
             id = "header"
             h1 { +"isaac \"newx\" turner" }
             h2 { +"portfolio Site" }
@@ -111,15 +111,21 @@ fun HTML.portfolioPage(projects: List<ProjectView>, user: CurrentUser?) {
                     }
                 }
 
-                p {
-                    id = "${project.anchor}-desc"
-                    // description is html written by the admin (trusted), so it is not escaped
-                    unsafe { +project.descriptionHtml }
-                }
-                externalLinks(project.links)
-                likeButton(project, user)
+				div(classes = "panel") {
+					h2 {
+						id = project.anchor
+						+project.title
+					}
+					p {
+						id = "${project.anchor}-desc"
+						// description is html written by the admin (trusted), so it is not escaped
+						unsafe { +project.descriptionHtml }
+					}
+					externalLinks(project.links)
+					likeButton(project, user)
+				}
                 br(); br()
-            }
+            	}
         }
 
         // footer
