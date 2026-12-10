@@ -46,7 +46,7 @@ sign into the admin account (from `.env`) to get an admin page link.
 | `BASE_URL`                       | `http://localhost:8080`                      | public url, used in emailed links. 									   |
 | `DATABASE_URL`                   | `jdbc:postgresql://localhost:5432/portfolio` |                                                                        |
 | `DB_USER` / `DB_PASSWORD`        | `postgres` / none                            |                                                                        |
-| `ADMIN_EMAILS`                   | none                                         | comma separated; these emails become admins when they sign in          |
+| `ADMIN_EMAILS`                   | none                                         | comma separated, these emails become admins when they sign in          |
 | `SMTP_HOST`                      | none                                         | unset = dev mode (links printed)                                       |
 | `SMTP_PORT`                      | `587`                                        |                                                                        |
 | `SMTP_USER` / `SMTP_PASSWORD`    | none                                         |  													   				   |
