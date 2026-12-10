@@ -36,6 +36,7 @@ sign into the admin account (from `.env`) to get an admin page link.
 | separate blog page 	 |
 | in-page image uploads	 |
 | live update post search |
+| preset and custom themes |
 
 
 ## environment variables
