@@ -35,6 +35,7 @@ sign into the admin account (from `.env`) to get an admin page link.
 | posts from other users |
 | separate blog page 	 |
 | in-page image uploads	 |
+| live update post search |
 
 
 ## environment variables
