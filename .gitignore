@@ -1,5 +1,6 @@
 build/
 .gradle/
 .idea/
+.env
 videos/*
 !videos/.gitkeep
