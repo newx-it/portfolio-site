@@ -29,7 +29,7 @@ two default projects are copied into the database the first time it is empty.
 
 sign into the admin account (from `.env`) to get an admin page link.
 
-## Possible future extensions 
+## possible future extensions 
 | feature 				 |
 |------------------------|
 | posts from other users |
